@@ -6,6 +6,7 @@ import warnings
 from flask import Flask, render_template, request
 from tensorflow.keras.models import load_model
 
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 warnings.filterwarnings("ignore")
 
 # Flask App Instance
