@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Waste Sorting Guide | EcoSort</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='guide.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>EcoSort</h1>
+        <em>Sort your waste, save the planet!</em>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('classify') }}">Classify</a></li>
+            <li><a href="{{ url_for('guide') }}">Guide</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="guide-hero">
+
+            <h1>Smart Waste Sorting Guide</h1>
+
+            <p>
+                Learn how to properly separate Organic and Recyclable
+                waste to help create a cleaner and more sustainable environment.
+            </p>
+
+        </section>
+
+        <!-- Categories -->
+
+        <section class="categories">
+
+            <h2>Waste Categories</h2>
+
+            <div class="category-grid">
+
+                <div class="category-card organic">
+
+                    <h3>Organic Waste 🌱</h3>
+
+                    <p>
+                        Organic waste refers to biodegradable materials
+                        that naturally decompose.
+                    </p>
+
+                    <ul>
+                        <li>Fruit Peels</li>
+                        <li>Vegetable Scraps</li>
+                        <li>Food Waste</li>
+                        <li>Garden Leaves</li>
+                        <li>Egg Shells</li>
+                        <li>Coffee Grounds</li>
+                    </ul>
+
+                </div>
+
+                <div class="category-card recyclable">
+
+                    <h3>Recyclable Waste ♻️</h3>
+
+                    <p>
+                        Recyclable waste can be processed and reused
+                        to create new products.
+                    </p>
+
+                    <ul>
+                        <li>Plastic Bottles</li>
+                        <li>Aluminium Cans</li>
+                        <li>Paper</li>
+                        <li>Cardboard</li>
+                        <li>Glass Bottles</li>
+                        <li>Metal Containers</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- How It Works -->
+
+        <section class="workflow">
+
+            <h2>How EcoSort Works</h2>
+
+            <div class="workflow-grid">
+
+                <div class="workflow-card">
+                    <span>1</span>
+                    <h3>Upload Image</h3>
+                    <p>Select a waste image from your device.</p>
+                </div>
+
+                <div class="workflow-card">
+                    <span>2</span>
+                    <h3>AI Processing</h3>
+                    <p>CNN-based deep learning model analyzes the image.</p>
+                </div>
+
+                <div class="workflow-card">
+                    <span>3</span>
+                    <h3>Classification</h3>
+                    <p>Waste is categorized as Organic or Recyclable.</p>
+                </div>
+
+                <div class="workflow-card">
+                    <span>4</span>
+                    <h3>Proper Disposal</h3>
+                    <p>Follow recommended disposal instructions.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Waste Sorting Tips -->
+
+        <section class="tips">
+
+            <h2>Waste Sorting Tips</h2>
+
+            <div class="tips-grid">
+
+                <div class="tip-card">
+                    <h3>✅ Clean Recyclables</h3>
+                    <p>
+                        Remove food residue before placing
+                        recyclable items in recycling bins.
+                    </p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>✅ Compost Organics</h3>
+                    <p>
+                        Organic waste can be converted into
+                        nutrient-rich compost.
+                    </p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>✅ Reduce Plastic Usage</h3>
+                    <p>
+                        Reuse containers and avoid
+                        single-use plastic products.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Important Note -->
+
+        <section class="note">
+
+            <h2>Important Note</h2>
+
+            <p>
+                Waste management rules vary by region.
+                Always follow the guidelines provided by your local
+                municipality or waste collection service.
+            </p>
+
+        </section>
+
+        <!-- CTA -->
+
+        <section class="guide-action">
+
+            <a href="{{ url_for('classify') }}"
+               class="guide-btn">
+
+                Classify Waste Now
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EcoSort | Smart Waste Classification System</p>
+    </footer>
+
+</body>
+</html>

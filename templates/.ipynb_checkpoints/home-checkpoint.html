@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>EcoSort | Smart Waste Classification</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='home.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>EcoSort</h1>
+        <em>Sort your waste, save the planet!</em>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('classify') }}">Classify</a></li>
+            <li><a href="{{ url_for('guide') }}">Guide</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <h1>AI-Powered Waste Classification</h1>
+
+            <p>
+                Upload an image and let EcoSort determine whether
+                your waste is Organic or Recyclable using Deep Learning.
+            </p>
+
+            <div class="hero-btns">
+                <a href="{{ url_for('classify') }}" class="btn-primary">
+                    Classify Waste
+                </a>
+
+                <a href="{{ url_for('guide') }}" class="btn-secondary">
+                    Learn More
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>Why Choose EcoSort?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>🧠 AI Classification</h3>
+                <p>
+                    Utilizes Convolutional Neural Networks to identify
+                    waste categories accurately.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📷 Image Upload</h3>
+                <p>
+                    Upload waste images and instantly receive
+                    classification results.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>♻ Smart Recycling</h3>
+                <p>
+                    Supports better waste segregation and
+                    environmentally responsible disposal.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Fast Results</h3>
+                <p>
+                    Receive AI predictions within seconds
+                    after uploading an image.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌍 Eco Friendly</h3>
+                <p>
+                    Promote sustainable waste management
+                    and reduce environmental impact.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Deep Learning</h3>
+                <p>
+                    Built using CNN and Computer Vision
+                    techniques for image classification.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Working Section -->
+    <section class="workflow">
+
+        <h2>How EcoSort Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <span>1</span>
+                <h3>Upload Image</h3>
+                <p>Select a waste image from your device.</p>
+            </div>
+
+            <div class="step">
+                <span>2</span>
+                <h3>AI Analysis</h3>
+                <p>The CNN model analyzes the uploaded image.</p>
+            </div>
+
+            <div class="step">
+                <span>3</span>
+                <h3>Prediction</h3>
+                <p>Classifies waste as Organic or Recyclable.</p>
+            </div>
+
+            <div class="step">
+                <span>4</span>
+                <h3>Smart Disposal</h3>
+                <p>Follow the recommendation for proper disposal.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2>25K+</h2>
+            <p>Training Images</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>2</h2>
+            <p>Waste Categories</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>AI</h2>
+            <p>Deep Learning Powered</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>24/7</h2>
+            <p>Classification Support</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoSort. Smart Waste Management System.</p>
+    </footer>
+
+</body>
+</html>

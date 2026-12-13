@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About EcoSort</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+        <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+    </head>
+    <body>
+        <header>
+            <h1>EcoSort</h1>
+            <em>Sort your waste, save the planet!</em>
+        </header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('classify') }}">Classify</a></li>
+                <li><a href="{{ url_for('guide') }}">Guide</a></li>
+                <li><a href="{{ url_for('about') }}" aria-current="page">About</a></li>
+            </ul>
+        </nav>
+        <main class="about-page">
+            <section class="content" aria-labelledby="about-heading">
+                <p class="content-label">About the project</p>
+                <h2 id="about-heading">Making waste sorting easier to understand.</h2>
+                <p>EcoSort is a waste-classification project built to help people make more informed decisions about everyday waste. It focuses on two broad categories: organic and recyclable.</p>
+                <p>The goal is to make sorting feel more approachable and connect image-based classification with practical disposal guidance.</p>
+                <div class="content-actions">
+                    <a class="content-cta" href="{{ url_for('classify') }}">Try classification</a>
+                    <a class="content-secondary" href="{{ url_for('guide') }}">Explore the guide</a>
+                </div>
+            </section>
+            <section class="features" aria-labelledby="about-features-heading">
+                <h2 id="about-features-heading">What EcoSort is about</h2>
+                <div class="feature-list">
+                    <article class="feature-card">
+                        <h3>Recognize</h3>
+                        <p>Use image classification as a starting point for identifying common waste categories.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Understand</h3>
+                        <p>Learn simple sorting practices and why separating waste can be helpful.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Use local guidance</h3>
+                        <p>Classification is only a guide. Accepted materials and disposal rules vary by location.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; EcoSort. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result | EcoSort</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+
+    <div class="result-container">
+
+        <div class="result-card">
+
+            <h1>Classification Result</h1>
+
+            <div class="image-section">
+                <img src="/{{ image_path }}" alt="Uploaded Waste Image">
+            </div>
+
+            <div class="prediction-section">
+
+                {% if label == "Organic" %}
+                <div class="badge organic">
+                    Organic Waste
+                </div>
+                {% else %}
+                <div class="badge recyclable">
+                    Recyclable Waste
+                </div>
+                {% endif %}
+
+                <h2>{{ label }}</h2>
+
+                <p class="confidence">
+                    Confidence Score:
+                    <strong>{{ probability }}%</strong>
+                </p>
+
+            </div>
+
+            <div class="info-section">
+
+                {% if label == "Organic" %}
+                <h3>Recommended Disposal</h3>
+
+                <p>
+                    This waste can be composted or disposed of
+                    in organic waste bins. Organic waste includes
+                    food scraps, vegetable peels, garden waste,
+                    and biodegradable materials.
+                </p>
+
+                {% else %}
+                <h3>Recommended Disposal</h3>
+
+                <p>
+                    This waste can be recycled and processed
+                    for reuse. Recyclable waste includes plastics,
+                    paper, cardboard, glass, and metal materials.
+                </p>
+
+                {% endif %}
+
+            </div>
+
+            <div class="buttons">
+
+                <a href="/classify" class="btn">
+                    Analyze Another Image
+                </a>
+
+                <a href="/" class="btn home-btn">
+                    Back Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
